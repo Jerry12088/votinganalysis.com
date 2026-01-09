@@ -1,3 +1,7 @@
+#ignore all text files
+*.txt
+#ingnore constconfig.txt
+constconfig.txt
 # Ignore all text files
 *.txt
 # Ignore votes.json so local votes aren’t committed

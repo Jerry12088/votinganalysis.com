@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>VOTING ANAYSIS CHEAT</title>
+  <title>VOTING COMES FIRST</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
